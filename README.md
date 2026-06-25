@@ -88,20 +88,37 @@ My 2026 target: land a role as a **Backend or AI Engineer** at a product-based s
 
 ---
 
+
+
 ## 🧠 Python Mastery — 8 Layers
 
+
+
 ```
+
 ──────────────────────────────────────────────────────────
+
   ✅  Layer 1 — Core Syntax & Data Structures
+
   ✅  Layer 2 — OOP & Design Patterns
+
   ✅  Layer 3 — Memory Management & Internals       
+
   ✅  Layer 4 — Generators, Iterators & Async
+
   ✅  Layer 5 — NumPy & Scientific Computing
+
   ✅  Layer 6 — System Design Fundamentals        
+
   🔄  Layer 7 — Scalable Backend Architecture
+
   🔄  Layer 8 — AI Engineering & Production ML    ← HERE
+
 ──────────────────────────────────────────────────────────
+
 ```
+
+
 
 ---
 
@@ -128,14 +145,20 @@ My 2026 target: land a role as a **Backend or AI Engineer** at a product-based s
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anshu-builds&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anshu-builds&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anshu-builds&theme=tokyonight" width="100%" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=anshu-builds&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshu-builds&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anshu-builds&theme=tokyonight" height="165" />
+
+</div>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=anshu-builds&theme=tokyonight&hide_border=true" />
 
 </div>
 
