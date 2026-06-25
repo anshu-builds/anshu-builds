@@ -94,12 +94,12 @@ My 2026 target: land a role as a **Backend or AI Engineer** at a product-based s
 ──────────────────────────────────────────────────────────
   ✅  Layer 1 — Core Syntax & Data Structures
   ✅  Layer 2 — OOP & Design Patterns
-  🔄  Layer 3 — Memory Management & Internals       ← HERE
-  🔄  Layer 4 — Generators, Iterators & Async
-  ⏳  Layer 5 — NumPy & Scientific Computing
-  ⏳  Layer 6 — System Design Fundamentals
-  ⏳  Layer 7 — Scalable Backend Architecture
-  ⏳  Layer 8 — AI Engineering & Production ML
+  ✅  Layer 3 — Memory Management & Internals       
+  ✅  Layer 4 — Generators, Iterators & Async
+  ✅  Layer 5 — NumPy & Scientific Computing
+  ✅  Layer 6 — System Design Fundamentals        
+  🔄  Layer 7 — Scalable Backend Architecture
+  🔄  Layer 8 — AI Engineering & Production ML    ← HERE
 ──────────────────────────────────────────────────────────
 ```
 
