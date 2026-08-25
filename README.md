@@ -149,19 +149,6 @@ My 2026 target: land a role as a **Backend or AI Engineer** at a product-based s
 
 </div>
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anshu-builds&theme=tokyonight" height="165" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anshu-builds&theme=tokyonight" height="165" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=anshu-builds&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
 ## 🌐 Connect with Me
