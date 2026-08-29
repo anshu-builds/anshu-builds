@@ -11,7 +11,7 @@
 I'm an **MCA student at Galgotias University** on a mission to go deep — not just wide.
 I don't just learn Python. I'm dissecting it across **8 Layers of Mastery**: from memory internals to scalable, production-grade architecture.
 
-My 2026 target: land a role as a **Backend or AI Engineer** at a product-based startup and build systems that scale.
+My 2026 target: land a role as a **AI Engineer** at a product-based startup and build systems that scale.
 
 ---
 
